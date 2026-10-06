@@ -1,0 +1,3 @@
+В этой статье мы подробно разберём, как подключить инкрементальный [энкодер](https://avtomatika.ru/blog/vidy-enkoderov) к модулю дискретных и счётных входов WB-MCM8 от компании Wiren Board. Мы рекомендуем использовать энкодеры с [NPN выходами](https://avtomatika.ru/blog/chto-takoe-otkrytyj-kollektor-npn-vykhod), (подробнее статье). Для примера возьмём энкодер Autonics E40H12-360-3-N-24 и покажем, как настроить модуль WB-MCM8 для работы в режимах AB и ABZ, а также как считывать и записывать данные через программу [Modbus Poll](https://avtomatika.ru/blog/modbus-poll-kak-polzovatsya).
+
+https://avtomatika.ru/blog/podklyuchenie-inkrementalnogo-enkodera
